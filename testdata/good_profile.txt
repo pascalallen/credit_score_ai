@@ -1,0 +1,14 @@
+Consumer Credit Snapshot
+
+Utilization: 12%
+Late payments: 1
+30-day late: 1
+Derogatory marks: 0
+Inquiries: 2
+Oldest account: 9 years
+Average age: 4 years
+Open accounts: 8
+Closed accounts: 3
+Installment accounts: 2
+Revolving accounts: 5
+Mortgage accounts: 1

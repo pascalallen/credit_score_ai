@@ -1,0 +1,10 @@
+Payment and History Details
+
+Late payments: 2
+30-day late: 2
+Derogatory marks: 0
+Hard pulls: 3
+Oldest account: 10 years
+Average age: 5 years
+Closed accounts: 2
+Mortgage accounts: 1

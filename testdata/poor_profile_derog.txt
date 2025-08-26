@@ -1,0 +1,19 @@
+Bureau Report Extract
+
+Revolving utilization: 92%
+Late payments: 5
+30-day late: 3
+60-day late: 1
+90-day late: 1
+Derogatory marks: 2
+Collections noted on accounts 1234 and 5678.
+Charge-off reported on account 4321.
+Bankrupt filing from 2018 referenced.
+Hard inquiries: 6
+Oldest account: 4 years
+Average age: 2 years
+Open accounts: 5
+Closed accounts: 7
+Installment accounts: 1
+Revolving accounts: 3
+Mortgage accounts: 0

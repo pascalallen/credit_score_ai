@@ -1,0 +1,6 @@
+Account Balances Summary
+
+Revolving utilization: 18%
+Open accounts: 7
+Revolving accounts: 5
+Installment accounts: 2

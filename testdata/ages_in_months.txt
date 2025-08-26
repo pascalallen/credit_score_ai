@@ -1,0 +1,11 @@
+Report Fragment
+
+Utilization: 8%
+Late payments: 0
+Inquiries: 1
+Oldest account: 144 months
+Average age: 54 months
+Open accounts: 9
+Installment accounts: 2
+Revolving accounts: 6
+Mortgage accounts: 1
